@@ -1,0 +1,122 @@
+# Unity generated files
+Library/
+Temp/
+Logs/
+Build/
+Builds/
+
+# Visual Studio files
+.vs/
+*.sln
+*.csproj
+*.unityproj
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+
+# Visual Studio Code
+.vscode
+
+# Xcode
+*.xcworkspace
+*.xcodeproj
+*.app
+*.ipa
+*.xcscmblueprint
+*.xccheckout
+
+# Android
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# iOS
+*.ipa
+*.xcarchive
+
+# User settings
+UserSettings/
+EditorUserSettings.asset
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Package manager
+Packages/manifest.json.backup
+Packages/packages-lock.json.backup
+
+# Rider
+.idea/
+
+# Burst
+BurstDebugInformation_DoNotShip/
+
+# Addressables
+Assets/AddressableAssetsData/*/*.bin*
+
+# TextMesh Pro
+Assets/TextMesh Pro/
+
+# Unity Analytics
+Assets/Unity Technologies/Unity Analytics/
+
+# Crashlytics
+Assets/Firebase/Crashlytics/
+
+# Play Services
+Assets/GoogleMobileAds/
+
+# Facebook SDK
+Assets/FacebookSDK/
+
+# Firebase
+Assets/Firebase/
+
+# SteamVR
+Assets/SteamVR/
+
+# Oculus
+Assets/Oculus/
+
+# Vuforia
+Assets/Vuforia/
+
+# AR Foundation
+Assets/Unity Technologies/AR Foundation/
+
+# Backup files
+*.bak
+*.backup
+*.tmp
+*~
+
+# Unity Test Framework
+Assets/UnityTestTools/
+
+# Unity Collaborate
+Assets/UnityCollaborate/
+
+# Unity IAP
+Assets/Unity Technologies/Unity IAP/
+
+# Unity Ads
+Assets/Unity Technologies/Unity Ads/
+
+# Unity Analytics
+Assets/Unity Technologies/Unity Analytics/
+
+# Unity Cloud Build
+/Assets/Unity Technologies/Unity Cloud Build/
